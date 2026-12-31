@@ -146,13 +146,15 @@ const projects: Project[] = [
     status: "ACTIVE",
     accent: "#677ee4", // Qusah indigo
     description:
-      "Custom Salla e-commerce theme built from scratch on the Twilight engine — full Arabic/RTL storefront covering product, cart, and checkout flows for a Saudi household-goods retailer.",
+      "Custom Salla theme built from scratch for a Saudi household-goods retailer, a full Arabic/RTL storefront covering product, cart, and checkout flows. Later migrated from Twig to React 19 and TypeScript with server-side rendering.",
     tech: [
       "Salla Platform",
       "Twilight Engine",
-      "JavaScript",
+      "React 19",
+      "TypeScript",
+      "TanStack Start",
       "Tailwind CSS",
-      "CSS3",
+      "Vitest",
     ],
     link: "https://qusahstore.com/",
     domain: "qusahstore.com",
@@ -166,8 +168,16 @@ const projects: Project[] = [
     status: "ACTIVE",
     accent: "#e35459", // Bareq red
     description:
-      "Salla storefront for one of Saudi Arabia's leading cleaning-product brands. Custom Twilight theme work across category, product, and checkout journeys, tuned for mobile-first Arabic shoppers.",
-    tech: ["Salla Platform", "Twilight Engine", "JavaScript", "CSS3"],
+      "Salla storefront for one of Saudi Arabia's leading cleaning-product brands, tuned for mobile-first Arabic shoppers across category, product, and checkout journeys. Moving the theme from Twig to React 19 cut lab-measured mobile LCP by 45% to 76%.",
+    tech: [
+      "Salla Platform",
+      "Twilight Engine",
+      "React 19",
+      "TypeScript",
+      "TanStack Start",
+      "Tailwind CSS",
+      "Vitest",
+    ],
     link: "https://bareq.sa/",
     domain: "bareq.sa",
     shot: bareqShot,
@@ -180,13 +190,15 @@ const projects: Project[] = [
     status: "ACTIVE",
     accent: "#208ec5", // Latafa petrol blue
     description:
-      "Custom Salla Twilight theme for a Saudi tissue manufacturer, built around bundle-led merchandising. Bespoke storefront components — a mega-menu, a redesigned product card, UGC and testimonial rails, and a gamified guess-and-win discount popup — all Arabic-first and RTL.",
+      "Custom Salla theme for a Saudi tissue manufacturer, built around bundle-led merchandising, with a mega-menu, testimonial rails, and a gamified guess-and-win discount popup. The React 19 rebuild raised its mobile PageSpeed score from 46 to 91, and the same theme also runs the Verzasca store through a brand skin.",
     tech: [
       "Salla Platform",
       "Twilight Engine",
-      "JavaScript",
+      "React 19",
+      "TypeScript",
+      "TanStack Start",
       "Tailwind CSS",
-      "CSS3",
+      "Vitest",
     ],
     link: "https://latafa.sa/",
     domain: "latafa.sa",
@@ -200,13 +212,15 @@ const projects: Project[] = [
     status: "ACTIVE",
     accent: "#7f77ee", // Nsmat royal blue, nudged violet to stay clear of Qusah
     description:
-      "Custom Salla Twilight theme for a Saudi sock brand. A bespoke product card carries the sale — inline size and colour pickers, per-pair unit pricing, savings badges, and purchase-count social proof — alongside a custom header, slide-out cart drawer, and footer. Arabic-first and RTL.",
+      "Custom Salla theme for a Saudi sock brand. A bespoke product card carries the sale, with inline size and colour pickers, per-pair unit pricing, savings badges, and purchase-count social proof. A custom header, slide-out cart drawer, and footer complete it, all rebuilt in React 19 with 400+ automated tests.",
     tech: [
       "Salla Platform",
       "Twilight Engine",
-      "JavaScript",
+      "React 19",
+      "TypeScript",
+      "TanStack Start",
       "Tailwind CSS",
-      "CSS3",
+      "Vitest",
     ],
     link: "https://nsmat.sa/",
     domain: "nsmat.sa",

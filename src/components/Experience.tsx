@@ -13,12 +13,21 @@ const experiences = [
     accent: "#00ff88",
     description: [
       "Building and shipping scalable React.js and Next.js applications for enterprise ERP and e-commerce products, working across the front end and the API layer",
-      "Developing custom Salla storefront themes and apps on the Twilight engine — product, cart, and checkout flows — for Saudi retail clients",
+      "Developing custom Salla storefront themes and apps on the Twilight engine for Saudi retail clients, covering product, cart, and checkout flows",
+      "Migrating storefront themes from Twig to React 19 and TypeScript on Salla's Twilight React theme engine (TanStack Start, server-side rendering): all four shipped and live on five stores, with 400+ automated tests per theme",
       "Consuming REST APIs with JWT authentication and role-based access control, gating both data fetching and client-side UI by user role",
       "Improving performance, reliability, and maintainability through component refactoring, image optimization, and deliberate rendering strategy (SSR / ISR)",
       "Collaborating with cross-functional teams to deliver features aligned with business requirements, in an Agile workflow using Jira and ClickUp",
     ],
-    tech: ["Next.js", "React.js", "Salla / Twilight", "RBAC", "SSR / ISR"],
+    tech: [
+      "Next.js",
+      "React.js",
+      "Salla / Twilight",
+      "TanStack Start",
+      "Vitest",
+      "RBAC",
+      "SSR / ISR",
+    ],
   },
   {
     quest: "QUEST_02",
